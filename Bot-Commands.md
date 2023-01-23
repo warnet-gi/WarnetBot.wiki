@@ -1,10 +1,10 @@
-# General Commands
+# 👥 General Commands
 | Application command | Prefix command | Permission | Kegunaan                                              |
 |---------------------|----------------|------------|-------------------------------------------------------|
 | `/help`             | `war! help`    | Everyone   | Mengembalikan link dokumentasi wiki github WarnetBot. |
 | `/about`            | -              | Everyone   | Menunjukkan informasi dasar bot.                      |
 
-# TCG Commands
+# 🎲 TCG Commands
 | Application command             | Parameter application command                           | Permission              | Kegunaan                                                                                              |
 |---------------------------------|---------------------------------------------------------|-------------------------|-------------------------------------------------------------------------------------------------------|
 | `/warnet-tcg register`          | -                                                       | Everyone                | Mendaftarkan akun discord ke database TCG Warnet.                                                     |
@@ -18,3 +18,9 @@
 | `/warnet-tcg set-match-result`  | `winner`: `discord.Member`<br>`loser`: `discord.Member` | Admin, Mod, Event Staff | Input hasil pertandingan suatu TCG dengan menentukan siapa yang menang dan kalah.                     |
 | `/warnet-tcg undo-match-result` | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Membatalkan hasil inputan yang sudah disubmit dengan mengembalikan perhitungan stats ke sebelumnya.   |
 | `/warnet-tcg set-member-stats`  | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Mengatur stats member secara manual.                                                                  |
+
+# 👮 Admin Commands
+| Application command      | Parameter application command                          | Prefix command | Permission        | Kegunaan                                                                      |
+|--------------------------|--------------------------------------------------------|----------------|-------------------|-------------------------------------------------------------------------------|
+| `/admin give-role-on-vc` | `vc`: `discord.VoiceChannel`<br>`role`: `discord.Role` | -              | Admin, Mod        | Memberikan role `role` ke semua member yang tersambung ke voice channel `vc`.  |
+| -                        | -                                                      | `war! ct`      | Admin, Mod, Staff | Mengembalikan topic channel tempat command ini dieksekusi dalam bentuk embed. |
