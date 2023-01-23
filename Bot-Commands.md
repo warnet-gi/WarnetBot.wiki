@@ -5,18 +5,16 @@
 | `/about`            | -              | Everyone   | Menunjukkan informasi dasar bot.                      |
 
 # TCG Commands
-| Application command | Prefix command | Permission | Kegunaan                                              |
-|---------------------|----------------|------------|-------------------------------------------------------|
-| `/about`            | -              | Everyone   | Menunjukkan informasi dasar bot.                      |
-| `/about`            | -              | Everyone   | Menunjukkan informasi dasar bot.                      |
-`/warnet-tcg register` - Member need to register before using other tcg commands.
-`/warnet-tcg member-stats` - Member can check their or someone else's TCG stats.
-`/warnet-tcg leaderboard` - ELO leaderboard for WARNET TCG.
-`/warnet-tcg rules` - Return TCG WARNET OPEN ruleset document link.
-`/warnet-tcg register-member` - __**(ADMIN)**__ register a member manually if they haven't registered on TCG leaderboard yet.
-`/warnet-tcg unregister-member` - __**(ADMIN)**__ Unregister a member from TCG leaderboard.
-`/warnet-tcg reset-stats` - __**(ADMIN)**__ Reset a member TCG stats.
-`/warnet-tcg reset-all-stats` - __**(ADMIN)**__ Reset all member TCG stats.
-`/warnet-tcg set-match-result` - __**(ADMIN)**__ Set the TCG match result between players.
-`/warnet-tcg undo-match-result` - __**(ADMIN)**__ Revert the TCG match result between players to the previous data.
-`/warnet-tcg set-member-stats` - __**(ADMIN)**__ Set tcg stats for a member manually.
+| Application command             | Parameter application command                           | Permission              | Kegunaan                                                                                              |
+|---------------------------------|---------------------------------------------------------|-------------------------|-------------------------------------------------------------------------------------------------------|
+| `/warnet-tcg register`          | -                                                       | Everyone                | Mendaftarkan akun discord ke database TCG Warnet.                                                     |
+| `/warnet-tcg member-stats`      | `member`: `discord.Member`                              | Everyone                | Melihat data statistiks seorang member yang terdaftar di database TCG Warnet.                         |
+| `/warnet-tcg leaderboard`       | -                                                       | Everyone                | Melihat leaderboard ELO semua member yang sudah mengikuti setidaknya satu match pada TCG WARNET OPEN. |
+| `/warnet-tcg rules`             | -                                                       | Everyone                | Menginformasikan link dokumen ruleset TCG WARNET OPEN.                                                |
+| `/warnet-tcg register-member`   | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Mendaftarkan member secara manual.                                                                    |
+| `/warnet-tcg unregister-member` | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Menghapus pendaftaran member dari database.                                                           |
+| `/warnet-tcg reset-stats`       | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Reset stats member yang dipilih ke default.                                                           |
+| `/warnet-tcg reset-all-stats`   | -                                                       | Admin, Mod, Event Staff | Reset semua stats member yang ada di database ke default.                                             |
+| `/warnet-tcg set-match-result`  | `winner`: `discord.Member`<br>`loser`: `discord.Member` | Admin, Mod, Event Staff | Input hasil pertandingan suatu TCG dengan menentukan siapa yang menang dan kalah.                     |
+| `/warnet-tcg undo-match-result` | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Membatalkan hasil inputan yang sudah disubmit dengan mengembalikan perhitungan stats ke sebelumnya.   |
+| `/warnet-tcg set-member-stats`  | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Mengatur stats member secara manual.                                                                  |
