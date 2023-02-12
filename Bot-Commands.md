@@ -1,11 +1,12 @@
 # 👥 General Commands
-| Application command | Prefix command | Permission | Kegunaan                                              |
-|---------------------|----------------|------------|-------------------------------------------------------|
-| `/help`             | `war! help`    | Everyone   | Mengembalikan link dokumentasi wiki github WarnetBot. |
-| `/about`            | -              | Everyone   | Menunjukkan informasi dasar bot.                      |
+| Application command | Prefix command                  | Command Parameter      | Permission | Kegunaan                                              |
+|---------------------|---------------------------------|------------------------|------------|-------------------------------------------------------|
+| `/help`             | `war! help`                     | -                      | Everyone   | Mengembalikan link dokumentasi wiki github WarnetBot. |
+| `/about`            | -                               | -                      | Everyone   | Menunjukkan informasi dasar bot.                      |
+| `/rolemembers`      | `war! rolemembers`<br>`war! rm` | `role`: `discord.Role` | Everyone   | Memberikan daftar member yang memiliki role `role`.   |
 
 # 🎲 TCG Commands
-| Application command             | Parameter application command                           | Permission              | Kegunaan                                                                                              |
+| Application command             | Application command Parameter                           | Permission              | Kegunaan                                                                                              |
 |---------------------------------|---------------------------------------------------------|-------------------------|-------------------------------------------------------------------------------------------------------|
 | `/warnet-tcg register`          | -                                                       | Everyone                | Mendaftarkan akun discord ke database TCG Warnet.                                                     |
 | `/warnet-tcg member-stats`      | `member`: `discord.Member`                              | Everyone                | Melihat data statistiks seorang member yang terdaftar di database TCG Warnet.                         |
@@ -20,7 +21,7 @@
 | `/warnet-tcg set-member-stats`  | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Mengatur stats member secara manual.                                                                  |
 
 # 👮 Admin Commands
-| Application command      | Parameter application command                          | Prefix command | Permission        | Kegunaan                                                                      |
+| Application command      | Application command Parameter                          | Prefix command | Permission        | Kegunaan                                                                      |
 |--------------------------|--------------------------------------------------------|----------------|-------------------|-------------------------------------------------------------------------------|
 | `/admin give-role-on-vc` | `vc`: `discord.VoiceChannel`<br>`role`: `discord.Role` | -              | Admin, Mod        | Memberikan role `role` ke semua member yang tersambung ke voice channel `vc`.  |
 | -                        | -                                                      | `war! ct`      | Admin, Mod, Staff | Mengembalikan topic channel tempat command ini dieksekusi dalam bentuk embed. |
