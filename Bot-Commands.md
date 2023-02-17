@@ -5,6 +5,8 @@
 | `/about`            | -                               | -                      | Everyone   | Menunjukkan informasi dasar bot.                      |
 | `/rolemembers`      | `war! rolemembers`<br>`war! rm` | `role`: `discord.Role` | Everyone   | Memberikan daftar member yang memiliki role `role`.   |
 
+
+
 # 🎲 TCG Commands
 | Application command             | Application command Parameter                           | Permission              | Kegunaan                                                                                              |
 |---------------------------------|---------------------------------------------------------|-------------------------|-------------------------------------------------------------------------------------------------------|
@@ -19,6 +21,15 @@
 | `/warnet-tcg set-match-result`  | `winner`: `discord.Member`<br>`loser`: `discord.Member` | Admin, Mod, Event Staff | Input hasil pertandingan suatu TCG dengan menentukan siapa yang menang dan kalah.                     |
 | `/warnet-tcg undo-match-result` | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Membatalkan hasil inputan yang sudah disubmit dengan mengembalikan perhitungan stats ke sebelumnya.   |
 | `/warnet-tcg set-member-stats`  | `member`: `discord.Member`                              | Admin, Mod, Event Staff | Mengatur stats member secara manual.                                                                  |
+
+# 🧷 Sticky Commands
+| Application command | Application command parameter                                                                      | Permission      | Kegunaan                                                                       |
+|---------------------|----------------------------------------------------------------------------------------------------|-----------------|--------------------------------------------------------------------------------|
+| `/sticky list`      | -                                                                                                  | manage_channels | Memberikan daftar channel yang memiliki sticky message beserta isi message nya |
+| `/sticky add`       | `message`: `str`<br>`channel`: `discord.TextChannel` or `discord.ForumChannel` or `discord.Thread` | manage_channels | Menambahkan sebuah sticky message ke suatu channel.                            |
+| `/sticky edit`      | `message`: `str`<br>`channel`: `discord.TextChannel` or `discord.ForumChannel` or `discord.Thread` | manage_channels | Mengedit sticky message yang sudah ada di suatu channel.                       |
+| `/sticky remove`    | `channel`: `discord.TextChannel` or `discord.ForumChannel` or `discord.Thread`                     | manage_channels | Menghapus sticky message yang berada di suatu channel.                         |
+| `/sticky purge`     | -                                                                                                  | manage_channels | Menghapus semua sticky message yang ada di server.                             |
 
 # 👮 Admin Commands
 | Application command      | Application command Parameter                          | Prefix command | Permission        | Kegunaan                                                                      |
