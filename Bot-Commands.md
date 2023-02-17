@@ -32,7 +32,8 @@
 | `/sticky purge`     | -                                                                                                  | manage_channels | Menghapus semua sticky message yang ada di server.                             |
 
 # 👮 Admin Commands
-| Application command      | Application command Parameter                          | Prefix command | Permission        | Kegunaan                                                                      |
-|--------------------------|--------------------------------------------------------|----------------|-------------------|-------------------------------------------------------------------------------|
-| `/admin give-role-on-vc` | `vc`: `discord.VoiceChannel`<br>`role`: `discord.Role` | -              | Admin, Mod        | Memberikan role `role` ke semua member yang tersambung ke voice channel `vc`.  |
-| -                        | -                                                      | `war! ct`      | Admin, Mod, Staff | Mengembalikan topic channel tempat command ini dieksekusi dalam bentuk embed. |
+| Application command      | Application command Parameter                                               | Prefix command | Permission        | Kegunaan                                                                      |
+|--------------------------|-----------------------------------------------------------------------------|----------------|-------------------|-------------------------------------------------------------------------------|
+| `/admin give-role-on-vc` | `vc`: `discord.VoiceChannel`<br>`role`: `discord.Role`                      | -              | Admin, Mod        | Memberikan role `role` ke semua member yang tersambung ke voice channel `vc`. |
+| -                        | -                                                                           | `war! ct`      | Admin, Mod, Staff | Mengembalikan topic channel tempat command ini dieksekusi dalam bentuk embed. |
+| `/admin send-message`    | `message`: `str`<br>`attachment`: `discord.Attachment`<br>`spoiler`: `bool` | -              | Admin, Mod        | Meneruskan pesan secara anonim melalui bot.                                   |
