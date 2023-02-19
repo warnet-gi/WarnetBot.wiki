@@ -1,9 +1,10 @@
 # 👥 General Commands
-| Application command | Prefix command                  | Command Parameter      | Permission | Kegunaan                                              |
-|---------------------|---------------------------------|------------------------|------------|-------------------------------------------------------|
-| `/help`             | `war! help`                     | -                      | Everyone   | Mengembalikan link dokumentasi wiki github WarnetBot. |
-| `/about`            | -                               | -                      | Everyone   | Menunjukkan informasi dasar bot.                      |
-| `/rolemembers`      | `war! rolemembers`<br>`war! rm` | `role`: `discord.Role` | Everyone   | Memberikan daftar member yang memiliki role `role`.   |
+| Application command | Prefix command                  | Command Parameter                                                                                                                                                | Permission | Kegunaan                                                                            |
+|---------------------|---------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-------------------------------------------------------------------------------------|
+| `/help`             | `war! help`                     | -                                                                                                                                                                | Everyone   | Mengembalikan link dokumentasi wiki github WarnetBot.                               |
+| `/about`            | -                               | -                                                                                                                                                                | Everyone   | Menunjukkan informasi dasar bot.                                                    |
+| `/rolemembers`      | `war! rolemembers`<br>`war! rm` | `role`: `discord.Role`                                                                                                                                           | Everyone   | Memberikan daftar member yang memiliki role `role`.                                 |
+| `/unix-timestamp`   | -                               | `day`: `int`<br>`month`: `int`<br>`year`: `int`<br>`hour`: `int`<br>`minute`: `minute`<br>`idn_timezoe`: `Literal["WIB (GMT+7)", "WIT (GMT+8)", "WITA (GMT+9)"]` | Everyone   | Mengembalikan kode timestamp waktu yang bisa digunakan dalam bentuk format discord. |
 
 
 
