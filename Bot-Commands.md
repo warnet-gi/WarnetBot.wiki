@@ -34,6 +34,15 @@
 | `/sticky remove`    | `channel`: `discord.TextChannel` or `discord.ForumChannel` or `discord.Thread`                     | manage_channels | Menghapus sticky message yang berada di suatu channel.                           |
 | `/sticky purge`     | -                                                                                                  | manage_channels | Menghapus semua sticky message yang ada di server.                               |
 
+# ✨ Khaenriah Commands
+| Prefix command          | Command Parameter                            | Permission                  | Kegunaan                                                    |
+|-------------------------|----------------------------------------------|-----------------------------|-------------------------------------------------------------|
+| `war! buronan`          | -                                            | administrator, certain role | Menampilkan daftar sub command dari command buronan.        |
+| `war! buronan warn`     | `member`: `discord.Member` or `discord.User` | administrator, certain role | Memberikan warning ke member dan menambahkan warning level. |
+| `war! buronan increase` | `member`: `discord.Member` or `discord.User` | administrator, certain role | Menaikkan level warning member secara manual.               |
+| `war! buronan decrease` | `member`: `discord.Member` or `discord.User` | administrator, certain role | Menurunkan level warning member secara manual.              |
+| `war! buronan list`     | -                                            | administrator, certain role | Menampilkan daftar member yang sudah terkena warning.       |
+
 # 👮 Admin Commands
 | Application command              | Application command Parameter                                                                                       | Prefix command     | Permission      | Kegunaan                                                                      |
 |----------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------|-----------------|-------------------------------------------------------------------------------|
